@@ -80,58 +80,51 @@ While dictating, say "comma", "period", "question mark", "new line", "new paragr
 ## FAQ
 
 <details>
-<summary><strong>Does anything leave my Mac?</strong></summary>
+<summary><strong>Does my audio leave my Mac?</strong></summary>
 
-No. Recording, transcription, summaries and Voice Edit all run on your Mac. Purr only goes online to download models and to check GitHub for updates. Once the models are downloaded, it works offline.
-
-</details>
-
-<details>
-<summary><strong>Which languages does it support?</strong></summary>
-
-Dictation uses Parakeet for English. Switch to Whisper in **Settings > Engine** for about 100 other languages, pick the one you speak (auto-detect can misread short clips), and optionally translate it into English. Meetings work in English and 27 more languages (pick one in **Settings > Meetings**), and the summary is written in the meeting's language.
+No. Purr works completely offline and locally on your Mac. Recording, transcription, and text summarization all run locally on your Mac. Purr only needs internet connectivity to download models and to update Purr to a newer version, if available.
 
 </details>
 
 <details>
-<summary><strong>Does meeting mode record the other people on my call?</strong></summary>
+<summary><strong>What languages can I dictate in?</strong></summary>
 
-Yes. It records your mic and your Mac's audio output together, so remote voices are transcribed too. On macOS 14.0 and 14.1, only your mic is recorded.
-
-When nothing plays through your Mac, like a meeting around one table, Purr tells the voices your mic hears apart and labels them Speaker 1, Speaker 2 and so on.
+Parakeet engine supports English only. With Whisper engine, the Tiny (English) and Base (English) models support English only, whereas Base, Small, Large V3 and Large V3 Turbo support about 100 languages, including English.
 
 </details>
 
 <details>
-<summary><strong>I can't see the icon in the menu bar.</strong></summary>
+<summary><strong>How does Purr record and transcribe a meeting?</strong></summary>
 
-On MacBooks with a notch, menu bar icons can hide behind it when the bar is full. Quit a few menu bar apps, hold ⌘ and drag icons to make room, or use [Ice](https://github.com/jordanbaird/Ice).
+Purr listens to your microphone and your Mac’s system audio, then transcribes both with echo cancellation and speaker diarization. When you join a call on Zoom, Google Meet, Teams or any other app, Purr picks up the meeting audio, and no bot joins the call. Purr can also generate [minutes of the meeting](https://purr.arunbrahma.com/meeting-notes-mac) with key decisions and action items.
+
+</details>
+
+<details>
+<summary><strong>Why can’t I see Purr’s icon in the menu bar?</strong></summary>
+
+On notched MacBooks the icon hides behind the notch when the menu bar is crowded. Hold Command and drag to reorder, quit a few menu bar apps, or use [Ice](https://github.com/jordanbaird/Ice) / Bartender to manage overflow. On macOS 26, also check that Purr is allowed in System Settings › Menu Bar.
+
+</details>
+
+<details>
+<summary><strong>How much disk space does Purr need?</strong></summary>
+
+Parakeet, the default, is about 450 MB and downloads during setup. The rest download only when you turn on what needs them: Smart Typing adds about 220 MB, words you add in Vocabulary about 100 MB, meetings in other languages about 630 MB, and Gemma 4 E2B, for summaries and Voice Edit, 3.35 GB. Whisper models run from about 140 MB to 950 MB. Settings › Models lists each one and can delete it.
 
 </details>
 
 <details>
 <summary><strong>How do I update Purr?</strong></summary>
 
-The first time Purr starts after setup, it asks whether to check for updates automatically. If you say yes, it checks GitHub once a day. You can also click **Check for Updates** in the menu bar or in About at any time, and turn automatic checks on or off in **Settings > General**.
-
-When there's a new version, you see what changed before anything installs. If one turns up while you're working, the menu bar icon gets a dot and the menu shows **Update Available**. Purr checks that each update is signed by its developer before it replaces the app, and it holds the relaunch while it's recording or transcribing.
+After setup, Purr asks whether to check for updates daily and install them for you. You can also click Check for Updates in the menu bar at any time.
 
 </details>
 
 <details>
-<summary><strong>How do I remove the models or uninstall Purr?</strong></summary>
+<summary><strong>Why does the menu say Permissions Needed?</strong></summary>
 
-**Settings > Models > Delete All** removes every downloaded model and keeps your meetings and settings. Models download again when a feature needs them.
-
-**Settings > General > Uninstall** moves Purr, its models and your meetings to the Trash, removes its settings, caches and permissions, and quits.
-
-If you already dragged Purr to the Trash, put it back and use Uninstall, or remove the rest yourself:
-
-```bash
-rm -rf ~/Library/Application\ Support/Purr     # models and meetings
-rm -rf ~/Library/Caches/com.arunbrahma.purr   # caches
-defaults delete com.arunbrahma.purr           # settings
-```
+Purr has lost Microphone or Accessibility access, usually because it was turned off in System Settings. Click Permissions Needed to turn it back on.
 
 </details>
 
