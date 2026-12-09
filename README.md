@@ -13,6 +13,8 @@ Dictation, meeting notes and voice editing that run entirely on your Mac.
 
 [![As seen on Open Source Alternatives](https://www.opensourcealternatives.to/badge-osa.svg)](https://www.opensourcealternatives.to)
 
+<a href="https://trendshift.io/repositories/67220?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-67220"><img src="https://trendshift.io/api/badge/trendshift/repositories/67220/daily?language=Swift" alt="iamarunbrahma/purr | Trendshift" width="250" height="55"/></a>
+
 </div>
 
 ## Video Demo
