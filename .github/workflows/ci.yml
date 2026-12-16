@@ -35,6 +35,9 @@ jobs:
       - name: Check dependency pins
         run: swift package --only-use-versions-from-resolved-file resolve
 
+      - name: Run tests
+        run: swift test
+
       # DEV_ID defaults to "-", an ad-hoc signature, so no certificate is
       # needed. Releases are still signed and notarized by hand.
       - name: Build the app
