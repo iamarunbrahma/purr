@@ -1,7 +1,22 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "Purr: Local, On-Device Speech Dictation and Meeting Transcription for macOS"
+abstract: "Purr is an open-source, MIT-licensed macOS application written in Swift for fully on-device speech-to-text dictation, in-place voice editing, and dual-channel meeting transcription on Apple Silicon. It combines Core Audio AUHAL capture, macOS Process Taps, SpeexDSP acoustic echo cancellation, local Core ML (Parakeet) and WhisperKit speech recognition, and on-device language model summarization without cloud inference or telemetry."
 authors:
-- family-names: "Brahma"
-  given-names: "Arun"
-title: "Purr: Local, on-device dictation and meeting notes for macOS"
-url: "https://github.com/iamarunbrahma/purr"
+  - family-names: "Brahma"
+    given-names: "Arun"
+repository-code: "https://github.com/iamarunbrahma/purr"
+url: "https://purr.arunbrahma.com"
+license: MIT
+keywords:
+  - speech-to-text
+  - automatic-speech-recognition
+  - on-device-ai
+  - macos
+  - swift
+  - core-ml
+  - whisper
+  - parakeet
+  - acoustic-echo-cancellation
+  - meeting-transcription

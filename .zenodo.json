@@ -1,0 +1,31 @@
+{
+  "title": "Purr: Local, On-Device Speech Dictation and Meeting Transcription for macOS",
+  "description": "Purr is an open-source, MIT-licensed macOS application written in Swift for fully on-device speech-to-text dictation, in-place voice editing, and dual-channel meeting transcription on Apple Silicon. It combines Core Audio AUHAL capture, macOS Process Taps, SpeexDSP acoustic echo cancellation, local Core ML (Parakeet) and WhisperKit speech recognition, and on-device language model summarization without cloud inference or telemetry.",
+  "upload_type": "software",
+  "license": "MIT",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Brahma, Arun"
+    }
+  ],
+  "keywords": [
+    "speech-to-text",
+    "automatic-speech-recognition",
+    "on-device-ai",
+    "macos",
+    "swift",
+    "core-ml",
+    "whisper",
+    "parakeet",
+    "acoustic-echo-cancellation",
+    "meeting-transcription"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://purr.arunbrahma.com",
+      "relation": "isDocumentedBy"
+    }
+  ]
+}
