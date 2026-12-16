@@ -48,7 +48,13 @@ By taking part in this project, you agree to:
    - Update the README if you change how something works
 
 3. **Check Your Changes**
-   There is no automated test suite yet, so build the app and try your change in it:
+   Run the automated unit test suite:
+   ```bash
+   swift test
+   ```
+   New features and bug fixes should add or update unit tests in `Tests/PurrTests/` whenever the logic can be tested without live microphone or accessibility hardware.
+
+   Also build the app and test your change interactively:
    ```bash
    make run
    ```

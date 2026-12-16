@@ -69,6 +69,11 @@ let package = Package(
                 .enableUpcomingFeature("BareSlashRegexLiterals")
             ]
         ),
+        .testTarget(
+            name: "PurrTests",
+            dependencies: ["Purr"],
+            path: "Tests/PurrTests"
+        ),
     ],
     // Tools 6.x would otherwise switch to the Swift 6 language mode and its
     // strict concurrency checking, which Purr hasn't been migrated to.
