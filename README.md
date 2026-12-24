@@ -66,7 +66,7 @@ Full guide: [How to use Purr](https://purr.arunbrahma.com/how-to-use-purr).
 | Mode       | Default      | Behavior                                           |
 | ---------- | ------------ | -------------------------------------------------- |
 | Dictate    | hold right ⌥ | Hold to talk, release to type.                     |
-| Meeting    | ⌃⌥ M         | Tap to start and stop. Records mic + system audio. |
+| Meeting    | ⌃⌥ M         | Tap to start and stop. Records mic + system audio and labels remote speakers. |
 | Voice Edit | ⌃⌥ E         | Select text, hold, say the change, release.        |
 
 Meeting and Voice Edit are off until you turn them on in Settings. Each mode has a few other keys to pick from, and Dictate can also start and stop with a tap.
@@ -98,7 +98,7 @@ Parakeet engine supports English only. With Whisper engine, the Tiny (English) a
 <details>
 <summary><strong>How does Purr record and transcribe a meeting?</strong></summary>
 
-Purr listens to your microphone and your Mac’s system audio, then transcribes both with echo cancellation and speaker diarization. When you join a call on Zoom, Google Meet, Teams or any other app, Purr picks up the meeting audio, and no bot joins the call. Purr can also generate [minutes of the meeting](https://purr.arunbrahma.com/meeting-notes-mac) with key decisions and action items.
+Purr listens to your microphone and your Mac’s system audio, then transcribes both with echo cancellation and speaker diarization. When you join a call on Zoom, Google Meet, Teams or any other app, Purr picks up the meeting audio, and no bot joins the call. Remote participants are transcribed and labeled too: you are You, and the others are Speaker 1, Speaker 2 and so on (macOS 14.2 or later; on 14.0 and 14.1 only the mic is recorded). Purr can also generate [minutes of the meeting](https://purr.arunbrahma.com/meeting-notes-mac) with key decisions and action items.
 
 </details>
 
