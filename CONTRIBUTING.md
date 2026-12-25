@@ -77,7 +77,7 @@ By taking part in this project, you agree to:
 
 3. **Review**
    - The CI build runs once a maintainer approves it for your pull request
-   - Claude posts an automated review. A maintainer reviews it too before merging.
+   - A maintainer reviews it before merging.
 
 ## Reporting Security Issues
 
